@@ -460,7 +460,7 @@ Dart                     2 repos             █░░░░░░░░░░�
 <h2>⚡ Recent Activity</h2>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#204396](https://github.com/openclaw/openclaw/pull/204396) in [openclaw/openclaw](https://github.com/openclaw/openclaw)
+1. 🚀 Published release [Hey GIG Android 0.6.6](https://github.com/labishbardiya/hey-gig/releases/tag/v0.6.6) in [labishbardiya/hey-gig](https://github.com/labishbardiya/hey-gig)
 <!--END_SECTION:activity-->
 
 <br/>
