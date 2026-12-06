@@ -460,7 +460,7 @@ Dart                     2 repos             █░░░░░░░░░░�
 <h2>⚡ Recent Activity</h2>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1470](https://github.com/benjamn/recast/pull/1470) in [benjamn/recast](https://github.com/benjamn/recast)
+1. 🗣 Commented on [#3687](https://github.com/kyegomez/swarms/pull/3687#issuecomment-7450961936) in [kyegomez/swarms](https://github.com/kyegomez/swarms)
 <!--END_SECTION:activity-->
 
 <br/>
