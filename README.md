@@ -460,7 +460,7 @@ Dart                     2 repos             █░░░░░░░░░░�
 <h2>⚡ Recent Activity</h2>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1](https://github.com/labishbardiya/GIG-Assistance-and-Training/pull/1) in [labishbardiya/GIG-Assistance-and-Training](https://github.com/labishbardiya/GIG-Assistance-and-Training)
+1. 🎉 Merged PR [#1](https://github.com/labishbardiya/GIG-Assistance-and-Training/pull/1) in [labishbardiya/GIG-Assistance-and-Training](https://github.com/labishbardiya/GIG-Assistance-and-Training)
 <!--END_SECTION:activity-->
 
 <br/>
