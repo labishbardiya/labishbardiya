@@ -460,7 +460,7 @@ Dart                     2 repos             █░░░░░░░░░░�
 <h2>⚡ Recent Activity</h2>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/labishbardiya/GIG-Assistance-and-Training/pull/1) in [labishbardiya/GIG-Assistance-and-Training](https://github.com/labishbardiya/GIG-Assistance-and-Training)
+1. 💪 Opened PR [#1981](https://github.com/mozarkai/optics-framework/pull/1981) in [mozarkai/optics-framework](https://github.com/mozarkai/optics-framework)
 <!--END_SECTION:activity-->
 
 <br/>
