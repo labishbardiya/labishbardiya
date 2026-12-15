@@ -460,7 +460,7 @@ Dart                     2 repos             █░░░░░░░░░░�
 <h2>⚡ Recent Activity</h2>
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Hey GIG Android 0.7.0](https://github.com/labishbardiya/gig/releases/tag/v0.7.0) in [labishbardiya/gig](https://github.com/labishbardiya/gig)
+1. 💪 Opened PR [#2226](https://github.com/mozarkai/optics-framework/pull/2226) in [mozarkai/optics-framework](https://github.com/mozarkai/optics-framework)
 <!--END_SECTION:activity-->
 
 <br/>
