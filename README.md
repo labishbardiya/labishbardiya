@@ -460,7 +460,7 @@ Dart                     2 repos             █░░░░░░░░░░�
 <h2>⚡ Recent Activity</h2>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#2226](https://github.com/mozarkai/optics-framework/pull/2226) in [mozarkai/optics-framework](https://github.com/mozarkai/optics-framework)
+1. 🗣 Commented on [#2226](https://github.com/mozarkai/optics-framework/pull/2226#issuecomment-7769605055) in [mozarkai/optics-framework](https://github.com/mozarkai/optics-framework)
 <!--END_SECTION:activity-->
 
 <br/>
