@@ -460,7 +460,7 @@ Dart                     2 repos             █░░░░░░░░░░�
 <h2>⚡ Recent Activity</h2>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#17016](https://github.com/python/typeshed/pull/17016) in [python/typeshed](https://github.com/python/typeshed)
+1. 💪 Opened PR [#2403](https://github.com/mozarkai/optics-framework/pull/2403) in [mozarkai/optics-framework](https://github.com/mozarkai/optics-framework)
 <!--END_SECTION:activity-->
 
 <br/>
