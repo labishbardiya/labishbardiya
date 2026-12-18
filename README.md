@@ -460,7 +460,7 @@ Dart                     2 repos             █░░░░░░░░░░�
 <h2>⚡ Recent Activity</h2>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#2075](https://github.com/walidboulanouar/freefall/pull/2075) in [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
+1. 🚀 Published release [Aapno Gaon v0.3.5 — Android pilot](https://github.com/labishbardiya/aapno-gaon/releases/tag/v0.3.5) in [labishbardiya/aapno-gaon](https://github.com/labishbardiya/aapno-gaon)
 <!--END_SECTION:activity-->
 
 <br/>
