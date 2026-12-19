@@ -460,7 +460,7 @@ Dart                     2 repos             █░░░░░░░░░░�
 <h2>⚡ Recent Activity</h2>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#119](https://github.com/labishbardiya/aapna-gaon/pull/119) in [labishbardiya/aapna-gaon](https://github.com/labishbardiya/aapna-gaon)
+1. 🚀 Published release [Aapna Gaon v0.5.5 · Android](https://github.com/labishbardiya/aapna-gaon/releases/tag/v0.5.5) in [labishbardiya/aapna-gaon](https://github.com/labishbardiya/aapna-gaon)
 <!--END_SECTION:activity-->
 
 <br/>
