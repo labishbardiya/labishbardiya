@@ -460,7 +460,7 @@ Dart                     2 repos             █░░░░░░░░░░�
 <h2>⚡ Recent Activity</h2>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#17015](https://github.com/python/typeshed/pull/17015) in [python/typeshed](https://github.com/python/typeshed)
+1. 🎉 Merged PR [#190](https://github.com/labishbardiya/aapna-gaon/pull/190) in [labishbardiya/aapna-gaon](https://github.com/labishbardiya/aapna-gaon)
 <!--END_SECTION:activity-->
 
 <br/>
