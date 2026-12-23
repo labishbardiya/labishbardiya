@@ -460,7 +460,7 @@ Dart                     2 repos             █░░░░░░░░░░�
 <h2>⚡ Recent Activity</h2>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2](https://github.com/labishbardiya/row-103/pull/2) in [labishbardiya/row-103](https://github.com/labishbardiya/row-103)
+1. 🎉 Merged PR [#7](https://github.com/labishbardiya/row-103/pull/7) in [labishbardiya/row-103](https://github.com/labishbardiya/row-103)
 <!--END_SECTION:activity-->
 
 <br/>
