@@ -460,7 +460,7 @@ Dart                     2 repos             █░░░░░░░░░░�
 <h2>⚡ Recent Activity</h2>
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Pym Context 0.4.2 — direct reads and verified reports](https://github.com/labishbardiya/pym-context/releases/tag/v0.4.2) in [labishbardiya/pym-context](https://github.com/labishbardiya/pym-context)
+1. 🎉 Merged PR [#6](https://github.com/labishbardiya/LeverageAI/pull/6) in [labishbardiya/LeverageAI](https://github.com/labishbardiya/LeverageAI)
 <!--END_SECTION:activity-->
 
 <br/>
