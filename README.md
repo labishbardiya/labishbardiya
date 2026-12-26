@@ -460,7 +460,7 @@ Dart                     2 repos             █░░░░░░░░░░�
 <h2>⚡ Recent Activity</h2>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1470](https://github.com/RunanywhereAI/runanywhere-sdks/pull/1470) in [RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks)
+1. 🔒 Closed issue [#228](https://github.com/labishbardiya/aapna-gaon/issues/228) in [labishbardiya/aapna-gaon](https://github.com/labishbardiya/aapna-gaon)
 <!--END_SECTION:activity-->
 
 <br/>
