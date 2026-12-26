@@ -460,7 +460,7 @@ Dart                     2 repos             █░░░░░░░░░░�
 <h2>⚡ Recent Activity</h2>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#6](https://github.com/labishbardiya/LeverageAI/pull/6) in [labishbardiya/LeverageAI](https://github.com/labishbardiya/LeverageAI)
+1. 💪 Opened PR [#1456](https://github.com/RunanywhereAI/runanywhere-sdks/pull/1456) in [RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks)
 <!--END_SECTION:activity-->
 
 <br/>
