@@ -460,7 +460,7 @@ Dart                     2 repos             █░░░░░░░░░░�
 <h2>⚡ Recent Activity</h2>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1470](https://github.com/RunanywhereAI/runanywhere-sdks/pull/1470) in [RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks)
+1. 🗣 Commented on [#2434](https://github.com/mozarkai/optics-framework/pull/2434#issuecomment-8115412515) in [mozarkai/optics-framework](https://github.com/mozarkai/optics-framework)
 <!--END_SECTION:activity-->
 
 <br/>
