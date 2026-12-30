@@ -460,7 +460,7 @@ Dart                     2 repos             █░░░░░░░░░░�
 <h2>⚡ Recent Activity</h2>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2128](https://github.com/fossasia/visdom/pull/2128) in [fossasia/visdom](https://github.com/fossasia/visdom)
+1. 🚀 Published release [Jain Alarm 1.4](https://github.com/labishbardiya/jain-alarm/releases/tag/v1.4) in [labishbardiya/jain-alarm](https://github.com/labishbardiya/jain-alarm)
 <!--END_SECTION:activity-->
 
 <br/>
